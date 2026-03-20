@@ -5,19 +5,22 @@ Este repositório reúne projetos desenvolvidos com foco em prática e evoluçã
 ## 🚀 Projetos
 
 - 🍔 Site de Hamburgueria Responsivo  
+  🔗 https://noctbyte-burger.netlify.app/
+
 - 💈 Site de Barbearia Responsivo  
+  🔗 https://noctbyte-barber.netlify.app/
+
 - 🏢 Site Institucional Empresarial  
+  🔗 https://noctbyte-company.netlify.app/
+
 - 📱 Landing Page de Aplicativo  
+  🔗 https://noctbyte-appflow.netlify.app/
 
 ## 🛠 Tecnologias utilizadas
 
 - HTML  
 - CSS  
 - JavaScript  
-
-## 🌐 Acesse os projetos
-
-Todos os projetos estão publicados online e podem ser acessados pelos links disponíveis neste repositório.
 
 ---
 
